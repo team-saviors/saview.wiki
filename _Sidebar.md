@@ -2,5 +2,5 @@
 <h1>📚 그라운드 룰<h1>
 <ul>
 <li>team rule<li>
-<li>development rule<li>
+
 <ul>
